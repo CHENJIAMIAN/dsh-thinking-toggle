@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "思考开关",
+    "description": "在输入框工具行加一个按钮，点一下开启模型思考，再点一下关闭，如此循环切换。",
+    "detail": "docs/DETAIL.md"
+  }
+}

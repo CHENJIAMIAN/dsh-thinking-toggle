@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Thinking toggle",
+    "description": "Adds one button to the composer toolbar: each click turns the model's reasoning on or off, cycling between the two.",
+    "detail": "docs/DETAIL.md"
+  }
+}

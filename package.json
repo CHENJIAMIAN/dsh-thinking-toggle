@@ -1,0 +1,60 @@
+{
+  "name": "dsh-thinking-toggle",
+  "version": "1.0.0",
+  "description": "Adds one button to the DeepSeek Harness composer: each click turns the model's thinking (reasoning effort) on or off, cycling between the two.",
+  "license": "MIT",
+  "author": "CHENJIAMIAN",
+  "type": "module",
+  "homepage": "https://github.com/CHENJIAMIAN/dsh-thinking-toggle#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CHENJIAMIAN/dsh-thinking-toggle.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CHENJIAMIAN/dsh-thinking-toggle/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek",
+    "thinking",
+    "reasoning",
+    "reasoning-effort",
+    "composer"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-model-selection"
+      ]
+    }
+  }
+}

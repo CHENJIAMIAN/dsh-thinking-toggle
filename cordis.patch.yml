@@ -1,0 +1,3 @@
+- insert:
+    - id: toggle-thinking
+      name: dsh-thinking-toggle
