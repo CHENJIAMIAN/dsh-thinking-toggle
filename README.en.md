@@ -83,7 +83,7 @@ Styles use only DSH theme tokens (`--dsw-alias-*`) and follow light/dark themes.
 
 ## Compatibility
 
-Requires DSH `>=0.2.2-rc.5` (`engines.dsh` in `package.json`).
+Requires DSH `>=0.2.2-rc.5 <0.4.0` (`engines.dsh` in `package.json`).
 
 ## License
 
