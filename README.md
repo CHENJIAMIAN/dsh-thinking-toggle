@@ -83,7 +83,7 @@ git clone https://github.com/CHENJIAMIAN/dsh-thinking-toggle.git
 
 ## 兼容性
 
-需要 DSH `>=0.2.2-rc.5 <0.4.0`（`package.json` 的 `engines.dsh`）。
+需要 DSH `>=0.2.2-rc.5 <0.5.0`（`package.json` 的 `engines.dsh`；覆盖 0.4.x，0.4.1-alpha.1 下已核对所用槽位与模型目录接口仍在）。
 
 ## License
 
